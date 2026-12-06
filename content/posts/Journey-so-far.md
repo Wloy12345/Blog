@@ -2,6 +2,7 @@
 date = '2026-12-05T17:24:48-05:00'
 draft = false
 title = 'Catch-up: My journey so far'
+tags = ['photography', 'cinematography', 'blender', 'ue5', 'game-dev', '3D']
 +++
 I've recently found that I have many interests and find my attention constantly being pulled. As a result, I have decided to create this blog to document my learning in fields I find interesting. Below, I will briefly note all my current interests and the learning resources I'm using to push those interests forward.
 
