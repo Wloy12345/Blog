@@ -1,0 +1,9 @@
+/* Space between lines inside a paragraph (PaperMod default is typically ~1.6) */
+.post-content {
+  line-height: 2;
+}
+
+/* Space between separate paragraphs */
+.post-content p {
+  margin-bottom: 1.5em;
+}
