@@ -2,6 +2,24 @@ baseURL = 'https://wloy12345.github.io/Blog/'
 locale = 'en-us'
 title = 'Wloy Blog'
 theme = 'PaperMod'
+
+[params.homeInfoParams]
+  Title = "Grass Fed Blog🌿"
+  Content = """
+Welcome to my blog. I write about my current interest and learnings.
+typically centered around Art, GameDev, Video Creation, and Computer Science
+
+All Posts are hand typed by me, no AI was used.
+"""
+
+[[params.socialIcons]]
+  name = "X"
+  url = "https://x.com/WloyGames"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/Wloy12345"
+
 [[menu.main]]
   identifier = "posts"
   name = "Posts"

@@ -7,3 +7,64 @@
 .post-content p {
   margin-bottom: 1.5em;
 }
+
+/* ---------- Light mode: sunny meadow ---------- */
+:root {
+  --theme: #f3f8ec;     /* page background */
+  --entry: #ffffff;     /* post cards */
+  --primary: #1f3d1a;   /* headings, titles */
+  --secondary: #4f6b45; /* dates, meta text */
+  --tertiary: #cfe3bf;  /* subtle accents, hover */
+  --content: #22301e;   /* body text */
+  --code-bg: #e6f0dc;
+  --border: #d6e6c8;
+  --grass: #3f8f2f;     /* custom accent */
+}
+
+/* ---------- Dark mode: grass at night ---------- */
+.dark,
+:root[data-theme="dark"] {
+  --theme: #142016;
+  --entry: #1c2b1e;
+  --primary: #e3f0d9;
+  --secondary: #a3b89a;
+  --tertiary: #2f4a32;
+  --content: #d6e4cf;
+  --code-bg: #223324;
+  --border: #2a3d2c;
+  --grass: #8fd16f;
+}
+
+/* Green links */
+.post-content a,
+.home-info a {
+  color: var(--grass);
+  box-shadow: 0 1px 0 var(--grass);
+}
+
+/* Make the intro box stand out */
+.home-info {
+  background: linear-gradient(135deg, var(--entry), var(--tertiary));
+  padding: 25px;
+}
+
+/* Post cards lift a little on hover */
+.post-entry:hover {
+  border-color: var(--grass);
+}
+
+/* ---------- Grass strip along the bottom of the page ---------- */
+.footer {
+  position: relative;
+  padding-bottom: 60px;
+}
+.footer::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 40px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cpath d='M0 40L4 12L8 40ZM8 40L14 4L18 40ZM16 40L22 16L26 40ZM24 40L32 0L35 40ZM33 40L40 14L43 40ZM41 40L48 6L51 40ZM49 40L55 18L60 40Z' fill='%234a8f3c'/%3E%3C/svg%3E") repeat-x bottom;
+  pointer-events: none;
+}
