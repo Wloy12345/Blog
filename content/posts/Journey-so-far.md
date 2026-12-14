@@ -88,7 +88,7 @@ Though I started college back as a way to get a decent job to support my art jou
 
 ## Computer Science
 
-Lastly we have Computer Science, a field I went into as a way to help pay for my art adventures and cost of living. When I first decided on this field of study it was a sure way to get a job that paid for living and possibly anything you'd like to do. Im not so sure on this anymore, but its not stopping me as its still a field that interests me. This is all im going to say here about CS ill leave some sources that have helped me solidify my learning a bit in this field.
+Lastly we have Computer Science, a field I went into as a way to help pay for my art and living expenses. When I first decided on this field of study it was a sure way to get a job. that paid for living and possibly anything you'd like to do. Im not so sure on this anymore, but its not stopping me as its still a field that interests me. This is all im going to say here about CS ill leave some sources that have helped me solidify my learning a bit in this field.
 
 - Coding
   - boot.dev
@@ -96,6 +96,6 @@ Lastly we have Computer Science, a field I went into as a way to help pay for my
 
 ## Conclusion
 
-Due to the AI boom computer science has become a "im not so sure if im going to get a job" deal for me. In this case I have taken on learning contracting and building homes as a way to pay more my CS and art. This will be my final fallback as I have already a decent knowledge of due to my dad who was a Class A contractor back in the day.
+Due to the AI boom computer science has become an "im not so sure if im going to get a job" deal for me. In this case I have taken on learning contracting and building homes as a way to pay for my CS and art. This will be my final fallback as I already have a decent amount of hands-on experience in this field.
 
 This is my first post, if you have read this far I would like to say thanks. Later on I wish to expand these topics into their own mega posts.
