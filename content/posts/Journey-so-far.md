@@ -12,14 +12,14 @@ It all started with photography. Around 2018–2019, I got my first DSLR camera,
 
 I didn't pay for any courses for photography. Out of all the skills, I'd say photography came to me more naturally than the rest, which probably had an effect on my opinion of photography courses.
 
-As much as I enjoyed photography, I couldn't see it paying the bills. This resulted in me pursuing a degree in computer science—more on that side of my learning later.
+As much as I enjoyed photography, I couldn't see it paying the bills. This resulted in me pursuing a degree in computer science, more on that side of my learning later.
 Photography helped me realize that if you put enough time into something, you CAN figure it out, even when it feels like you're smashing your head into a brick wall. This led me into pursuing other forms of art and other forms of learning. I was addicted to the feeling of overcoming a challenge.
 
 ## Cinematography
 
 I had a camera that was capable of both photo and video, but a new toy came out: the mirrorless camera. I needed it and purchased a Canon R6. With this, I started my video creation journey. Much of my skills seem to have transferred over, allowing me to be pretty decent at cinematography/taking video. I did some video work for a church I was at and a wedding for a relative.
 
-The idea of taking video was appealing because that's something I can see myself making money with. The bar is set higher, and the skills needed can result in a higher price tag for the services. Unfortunately or fortunately, this resulted in my first learning rabbit hole—or what I'm going to call a "learning pit." I can take video, but how do I edit the video? How do I color grade the video? How do I manage all the file space needed? How do I light my scenes? How do I upgrade my PC to handle editing? What software should I use? How do I design motion graphics? How do I make VFX for the videos to stand out? I'm sure there's a lot more I'm forgetting (a reason why I'm starting a blog). Being the stubborn person that I can be, I wanted to learn it all. Take note: some of these extra learnings that come from taking video can be careers all by themselves.
+The idea of taking video was appealing because that's something I can see myself making money with. The bar is set higher, and the skills needed can result in a higher price tag for the services. Unfortunately or fortunately, this resulted in my first learning rabbit hole or what I'm going to call a "learning pit." I can take video, but how do I edit the video? How do I color grade the video? How do I manage all the file space needed? How do I light my scenes? How do I upgrade my PC to handle editing? What software should I use? How do I design motion graphics? How do I make VFX for the videos to stand out? I'm sure there's a lot more I'm forgetting (a reason why I'm starting a blog). Being the stubborn person that I can be, I wanted to learn it all. Take note: some of these extra learnings that come from taking video can be careers all by themselves.
 
 Some of these I'm still in the process of learning, so I will rapid-fire some resources I've used and am currently using. Note: these will get bigger posts later on.
 
@@ -45,13 +45,13 @@ For Blender, the biggest jump in my learning came when I took courses by [Grant 
 
 UE5 came a little after I started my Blender journey. I liked the idea of having real-time rendering for assets I made in Blender. Courses I used were the [Bad Decisions](https://www.youtube.com/@badxstudio) Unreal course, multiple courses by my favorite instructor/tutor/legend [Stephen Ulibarri](https://www.patreon.com/cw/DruidMechanics), [Proj Prod](https://www.youtube.com/@ProjProd), and recently [Tom Looman's](https://tomlooman.com/courses/unrealengine-cpp/) courses. This also ended up resulting in me wanting to pursue a path into game development.
 
-I am still currently working on properly learning *animation* and *VFX* in UE5 and Blender. To quickly list what I am using: [P2Design](https://www.p2design-academy.com/), [RedefineFX](https://redefinefx.com/)—which I am a little hurt on because I purchased the complete course but missed out on his new upgraded MCP course—and [VFX Apprentice](https://www.vfxapprentice.com/), which is a bit pricey but good.
+I am still currently working on properly learning *animation* and *VFX* in UE5 and Blender. To quickly list what I am using: [P2Design](https://www.p2design-academy.com/), [RedefineFX](https://redefinefx.com/)(which I am a little hurt on because I purchased the complete course but missed out on his new upgraded MCP course),and [VFX Apprentice](https://www.vfxapprentice.com/)(which is a bit pricey but good).
 
 ## Game Dev
 
 I'm just starting my Game Dev journey. Fortunately, I'm familiar with the UE5 engine and can build a basic game via Blueprints and other skills I've acquired through previously mentioned learning in 3D. Unfortunately, I'm lacking in actual programming. To help with this, I am currently taking college courses through the University of Phoenix.
 
-Though I started college back as a way to get a decent job to support my art journey, I feel my skills lack even though I'm about to graduate—I am not confident (yes, I just used an em-dash). To make things better, I've started taking Boot.dev classes and Stephen's programming courses. I highly recommend Boot.dev, as after just 10 days I feel so much more confident in my skills; it's also what's allowed me to create this blog. To recap & categorize my learning:
+Though I started college back as a way to get a decent job to support my art journey, I feel my skills lack even though I'm about to graduate; I am not confident (yes, I just used an em-dash). To make things better, I've started taking Boot.dev classes and Stephen's programming courses. I highly recommend Boot.dev, as after just 10 days I feel so much more confident in my skills; it's also what's allowed me to create this blog. To recap & categorize my learning:
 
 - Blender
   - General navigation and usage
@@ -77,7 +77,7 @@ Though I started college back as a way to get a decent job to support my art jou
   - VFX
     - VFX Apprentice
     - RedefineFX
-    - P2Design — Ablaze, Realtime VFX course in Unreal Engine 5 by Nicolas Trevisan
+    - P2Design: Ablaze, Realtime VFX course in Unreal Engine 5 by Nicolas Trevisan
 - Coding
   - General coding
     - Boot.dev
