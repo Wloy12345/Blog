@@ -8,7 +8,7 @@ I've recently found that I have many interests and find my attention constantly 
 
 ## The start of my artist journey
 
-It all started with photography. Around 2018–2019, I got my first DSLR camera, a Canon 80D, and became extremely competitive with myself in creating the perfect picture. My biggest inspiration and learning resource came from the YouTuber Peter McKinnon. This is due to the content he had made to help artists use their camera and because his style of photography spoke to my inner artist.
+It all started with photography. Around 2018-2019, I got my first DSLR camera, a Canon 80D, and became extremely competitive with myself in creating the perfect picture. My biggest inspiration and learning resource came from the YouTuber Peter McKinnon. This is due to the content he had made to help artists use their camera and because his style of photography spoke to my inner artist.
 
 I didn't pay for any courses for photography. Out of all the skills, I'd say photography came to me more naturally than the rest, which probably had an effect on my opinion of photography courses.
 
@@ -29,13 +29,13 @@ Some of these I'm still in the process of learning, so I will rapid-fire some re
 
 - Color grade videos – Still learning
 
-- Motion graphics – Ground Control by Casey Faris, FusionBrew on YouTube, Ducky 3D on YouTube
+- Motion graphics - Ground Control by Casey Faris, FusionBrew on YouTube, Ducky 3D on YouTube
 
 - Cinematography - Ermia Ramez on YouTube
 
-- Lighting – I feel this can be endless learning; will need its own post
+- Lighting - I feel this can be endless learning; will need its own post
 
-- VFX – Casey Faris on YouTube, Corridor Crew on YouTube
+- VFX - Casey Faris on YouTube, Corridor Crew on YouTube
 
 ## 3D
 
@@ -51,7 +51,7 @@ I am still currently working on properly learning *animation* and *VFX* in UE5 a
 
 I'm just starting my Game Dev journey. Fortunately, I'm familiar with the UE5 engine and can build a basic game via Blueprints and other skills I've acquired through previously mentioned learning in 3D. Unfortunately, I'm lacking in actual programming. To help with this, I am currently taking college courses through the University of Phoenix.
 
-Though I started college back as a way to get a decent job to support my art journey, I feel my skills lack even though I'm about to graduate; I am not confident (yes, I just used an em-dash). To make things better, I've started taking Boot.dev classes and Stephen's programming courses. I highly recommend Boot.dev, as after just 10 days I feel so much more confident in my skills; it's also what's allowed me to create this blog. To recap & categorize my learning:
+Though I started college back as a way to get a decent job to support my art journey, I feel my skills lack even though I'm about to graduate; I am not confident. To make things better, I've started taking Boot.dev classes and Stephen's programming courses. I highly recommend Boot.dev, as after just 10 days I feel so much more confident in my skills; it's also what's allowed me to create this blog. To recap & categorize my learning:
 
 - Blender
   - General navigation and usage
@@ -80,8 +80,22 @@ Though I started college back as a way to get a decent job to support my art jou
     - P2Design: Ablaze, Realtime VFX course in Unreal Engine 5 by Nicolas Trevisan
 - Coding
   - General coding
-    - Boot.dev
+    - [boot.dev](https://www.boot.dev/)
     - Stephen Ulibarri
   - Game-focused coding
     - Stephen Ulibarri
     - Tom Looman
+
+## Computer Science
+
+Lastly we have Computer Science, a field I went into as a way to help pay for my art adventures and cost of living. When I first decided on this field of study it was a sure way to get a job that paid for living and possibly anything you'd like to do. Im not so sure on this anymore, but its not stopping me as its still a field that interests me. This is all im going to say here about CS ill leave some sources that have helped me solidify my learning a bit in this field.
+
+- Coding
+  - boot.dev
+  - [Coding with Mosh](https://codewithmosh.com/)
+
+## Conclusion
+
+Due to the AI boom computer science has become a "im not so sure if im going to get a job" deal for me. In this case I have taken on learning contracting and building homes as a way to pay more my CS and art. This will be my final fallback as I have already a decent knowledge of due to my dad who was a Class A contractor back in the day.
+
+This is my first post, if you have read this far I would like to say thanks. Later on I wish to expand these topics into their own mega posts.
