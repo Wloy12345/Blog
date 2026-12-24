@@ -1,7 +1,7 @@
 +++
 date = '2026-12-23T20:14:00-05:00'
 draft = false
-title = 'Intro to Game Dev Pt 1'
+title = 'Intro to Game Dev (Pt. 1): Fun, Story, Block Outs'
 tags = ['game-dev']
 +++
 
