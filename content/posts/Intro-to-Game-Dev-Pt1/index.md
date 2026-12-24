@@ -4,9 +4,6 @@ draft = false
 title = 'Intro to Game Dev (Pt. 1): Fun, Story, Block Outs'
 tags = ['game-dev']
 +++
-
-# Intro to Game Dev (Pt. 1): Fun, Story, Block Outs
-
 In this post I will summarize what I know about everything a solo dev may need to learn to get started in developing a game. I will strive to keep this post short but knowledgeable at the same time.
 
 ## Understanding fun
